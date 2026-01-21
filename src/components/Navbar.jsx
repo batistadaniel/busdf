@@ -8,10 +8,10 @@ function Navbar() {
 
   ];
   return (
-    <nav>
-      <ul>
+    <nav className="bg-white p-4 shadow-md ">
+      <ul className="flex space-x-4">
         {itensNavbar.map((item) => (
-          <li key={item.key}>
+          <li key={item.key} className="text-blue-500 hover:text-blue-700">
             <Link to={item.key}>{item.label}</Link>
           </li>
         ))}

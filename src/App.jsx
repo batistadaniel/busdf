@@ -8,10 +8,14 @@ import Navbar from './components/Navbar.jsx'
 
 function App() {
   return (
-    <main>
+
+    <div className='bg-gray-100 min-h-screen'>
       <Navbar/>
-      <Outlet /> {/* 5 - ponto de insercao das rotas */}
-    </main>
+      <main>
+        <Outlet /> {/* 5 - ponto de insercao das rotas */}
+      </main>
+      
+    </div>
     
   )
 }

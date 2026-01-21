@@ -1,7 +1,7 @@
 // criando o arquivo de rotas AppRoutes.jsx para organizar as rotas da aplicacao
 import { createBrowserRouter } from 'react-router-dom'
 
-// Importando as paginas 
+// importando as paginas 
 import App from '../App.jsx'
 import Home from '../pages/Home'
 import MapView from '../pages/MapView.jsx'
